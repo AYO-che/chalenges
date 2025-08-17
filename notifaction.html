@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f5f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      width: 500px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .header h2 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .header .count {
+      background: #0a4cff;
+      color: #fff;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-left: 8px;
+    }
+
+    .header a {
+      color: gray;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    .notification {
+      display: flex;
+      align-items: flex-start;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .notification.unread {
+      background: #f0f6ff;
+    }
+
+    .notification img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 12px;
+    }
+
+    .notification p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .notification p .name {
+      font-weight: bold;
+      color: #222;
+    }
+
+    .notification p .highlight {
+      font-weight: bold;
+      color: #0a4cff;
+      cursor: pointer;
+    }
+
+    .notification .time {
+      display: block;
+      font-size: 12px;
+      color: gray;
+      margin-top: 2px;
+    }
+
+    .notification .message {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 10px;
+      border-radius: 6px;
+      margin-top: 8px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .notification .post-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 6px;
+      margin-left: auto;
+    }
+
+    .dot {
+      color: red;
+      font-size: 18px;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Notifications <span class="count">3</span></h2>
+      <a href="#">Mark all as read</a>
+    </div>
+
+    <!-- Notifications list -->
+    <div class="notification unread">
+      <img src="https://i.pravatar.cc/40?img=1" alt="">
+      <div>
+        <p><span class="name">Mark Webber</span> reacted to your recent post <span class="highlight">My first tournament today!</span> <span class="dot">•</span></p>
+        <span class="time">1m ago</span>
+      </div>
+    </div>
+
+    <div class="notification unread">
+      <img src="https://i.pravatar.cc/40?img=2" alt="">
+      <div>
+        <p><span class="name">Angela Gray</span> followed you <span class="dot">•</span></p>
+        <span class="time">5m ago</span>
+      </div>
+    </div>
+
+    <div class="notification unread">
+      <img src="https://i.pravatar.cc/40?img=3" alt="">
+      <div>
+        <p><span class="name">Jacob Thompson</span> has joined your group <span class="highlight">Chess Club</span> <span class="dot">•</span></p>
+        <span class="time">1 day ago</span>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/40?img=4" alt="">
+      <div>
+        <p><span class="name">Rizky Hasanuddin</span> sent you a private message</p>
+        <span class="time">5 days ago</span>
+        <div class="message">
+          Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and I'm already having lots of fun and improving my game.
+        </div>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/40?img=5" alt="">
+      <div style="flex:1;">
+        <p><span class="name">Kimberly Smith</span> commented on your picture</p>
+        <span class="time">1 week ago</span>
+      </div>
+      <img class="post-img" src="https://picsum.photos/40/40" alt="">
+    </div>
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/40?img=6" alt="">
+      <div>
+        <p><span class="name">Nathan Peterson</span> reacted to your recent post <span class="highlight">5 end-game strategies to increase your win rate</span></p>
+        <span class="time">2 weeks ago</span>
+      </div>
+    </div>
+
+    <div class="notification">
+      <img src="https://i.pravatar.cc/40?img=7" alt="">
+      <div>
+        <p><span class="name">Anna Kim</span> left the group <span class="highlight">Chess Club</span></p>
+        <span class="time">2 weeks ago</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

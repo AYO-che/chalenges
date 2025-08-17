@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media AI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f6f6f6;
+      margin: 0;
+      padding: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: minmax(120px, auto);
+      gap: 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .box {
+      border-radius: 16px;
+      padding: 20px;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .yellow { background: #FFD85D; }
+    .orange { background: #FFB347; }
+    .purple { background: #9C6BFF; color: white; }
+    .white  { background: white; }
+
+    .create    { grid-column: 1; grid-row: 1 / 3; }
+    .main      { grid-column: 2 / 4; grid-row: 1; }
+    .schedule  { grid-column: 4; grid-row: 1 / 3; }
+    .write     { grid-column: 1; grid-row: 3 / 5; }
+    .manage    { grid-column: 2; grid-row: 2; }
+    .maintain  { grid-column: 3; grid-row: 2; }
+    .growth    { grid-column: 2; grid-row: 3; }
+    .followers { grid-column: 3 / 5; grid-row: 3 / 5; }
+
+    .big { font-size: 22px; font-weight: 700; }
+    .medium { font-size: 16px; font-weight: 500; }
+    .small { font-size: 13px; font-weight: 400; color: #444; }
+
+    .schedule .medium, 
+    .schedule .small, 
+    .write .big {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      background: #9C6BFF;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 14px;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .box img {
+      max-width: 80px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid">
+
+    <div class="box yellow create">
+      <p class="medium">Create and schedule content <b>quicker.</b></p>
+      <button>Create Post</button>
+    </div>
+
+    <div class="box purple main">
+      <p class="big">Social Media <span style="color:#FFD85D;">10x Faster</span> with AI</p>
+      <p class="small">⭐⭐⭐⭐⭐ <br>Over 4,000 5-star reviews</p>
+    </div>
+
+    <div class="box purple schedule">
+      <p class="medium">Schedule to social media.</p>
+      <p class="small">Best Time to Post</p>
+      <img src="pic/AI4.jpg" alt="Best Time to Post">
+    </div>
+
+    <div class="box orange write">
+      <p class="big">Write your content using AI!</p>
+      <img src="pic/AI2.png" alt="AI Writing Content">
+    </div>
+
+    <div class="box white manage">
+      <p class="medium">Manage multiple accounts and platforms.</p>
+      <img src="pic/AI3.png" alt="Manage Accounts">
+    </div>
+
+    <div class="box yellow maintain">
+      <p class="medium">Maintain a consistent posting schedule.</p>
+    </div>
+
+    <div class="box white growth">
+      <p class="big">&gt;56%</p>
+      <p class="small">faster audience growth</p>
+      <img src="pic/AI1.png" alt="Audience Growth">
+    </div>
+
+    <div class="box purple followers">
+      <p class="big">Grow followers with non-stop content.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web 3.0 News</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      color: #000;
+    }
+
+ 
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+    }
+
+    header h1 {
+      font-weight: bold;
+      font-size: 32px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+    }
+
+
+    main {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+      padding: 20px 60px;
+    }
+
+    .left img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+
+    .left-bottom {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .left-bottom h2 {
+      font-size: 40px;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .left-bottom p {
+      color: #555;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .read-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #f44336;
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: uppercase;
+      border-radius: 3px;
+      width: fit-content;
+    }
+
+    .right {
+      background: #00001a;
+      color: white;
+      padding: 20px;
+      border-radius: 5px;
+    }
+
+    .right h3 {
+      color: orange;
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .right article {
+      border-bottom: 1px solid gray;
+      padding: 15px 0;
+    }
+
+    .right article:last-child {
+      border-bottom: none;
+    }
+
+    .right h4 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .right p {
+      margin: 5px 0 0;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+ 
+    .bottom {
+      display: flex;
+      gap: 30px;
+      padding: 20px 60px 40px;
+    }
+
+    .bottom article {
+      flex: 1;
+      display: flex;
+      gap: 15px;
+    }
+
+    .bottom img {
+      width: 100px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .bottom-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .bottom .number {
+      color: #ccc;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .bottom h4 {
+      margin: 5px 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .bottom p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+ 
+  <header>
+    <h1>W.</h1>
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>New</li>
+        <li>Popular</li>
+        <li>Trending</li>
+        <li>Categories</li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="left">
+      <img src="pic/p4.jpg" alt="Web 3.0">
+
+      <div class="left-bottom">
+        <h2>The Bright Future of Web 3.0?</h2>
+
+        <div>
+          <p>
+            We dive into the next evolution of the web that claims to put the power
+            of the platforms back into the hands of the people. But is it really
+            fulfilling its promise?
+          </p>
+          <a href="#" class="read-btn">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <h3>New</h3>
+      <article>
+        <h4>Hydrogen VS Electric Cars</h4>
+        <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      </article>
+      <article>
+        <h4>The Downsides of AI Artistry</h4>
+        <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      </article>
+      <article>
+        <h4>Is VC Funding Drying Up?</h4>
+        <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+      </article>
+    </div>
+  </main>
+
+  <section class="bottom">
+    <article>
+      <img src="pic/p1.jpg" alt="Retro PCs">
+      <div class="bottom-content">
+        <div class="number">01</div>
+        <h4>Reviving Retro PCs</h4>
+        <p>What happens when old PCs are given modern upgrades?</p>
+      </div>
+    </article>
+    <article>
+      <img src="pic/p2.jpg" alt="Laptops">
+      <div class="bottom-content">
+        <div class="number">02</div>
+        <h4>Top 10 Laptops of 2022</h4>
+        <p>Our best picks for various needs and budgets.</p>
+      </div>
+    </article>
+    <article>
+      <img src="pic/p3.jpg" alt="Gaming">
+      <div class="bottom-content">
+        <div class="number">03</div>
+        <h4>The Growth of Gaming</h4>
+        <p>How the pandemic has sparked fresh opportunities.</p>
+      </div>
+    </article>
+  </section>
+</body>
+</html>
